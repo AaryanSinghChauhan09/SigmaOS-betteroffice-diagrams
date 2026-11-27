@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-betteroffice-diagrams"
+version = "0.1.0"
+category = "productivity"
+description = "SigmaOS BetterOffice — Diagramming component"
