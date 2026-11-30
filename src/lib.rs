@@ -109,4 +109,50 @@ mod tests {
         // Assert
         assert!(matches!(result, Err(ComponentError::InvalidId(_))));
     }
+
+    #[test]
+    fn test_activate_not_found() {
+        // Arrange
+        let mut reg = ComponentRegistry::new();
+        // Act
+        let result = reg.activate("nonexistent");
+        // Assert
+        assert!(matches!(result, Err(ComponentError::NotFound(_))));
+    }
+
+    #[test]
+    fn test_get_nonexistent() {
+        // Arrange
+        let reg = ComponentRegistry::new();
+        // Act / Assert
+        assert!(reg.get("nonexistent").is_none());
+    }
+
+    #[test]
+    fn test_list_components() {
+        // Arrange
+        let mut reg = ComponentRegistry::new();
+        reg.register("diagram-1", "Flowchart").unwrap();
+        reg.register("diagram-2", "Org Chart").unwrap();
+        // Act / Assert
+        assert_eq!(reg.list().len(), 2);
+    }
+
+    #[test]
+    fn test_component_default_enabled() {
+        // Arrange
+        let mut reg = ComponentRegistry::new();
+        reg.register("diagram", "Diagram Tool").unwrap();
+        // Act / Assert
+        assert!(reg.get("diagram").unwrap().enabled);
+    }
+
+    #[test]
+    fn test_initial_status_inactive() {
+        // Arrange
+        let mut reg = ComponentRegistry::new();
+        reg.register("diagram", "Diagram Tool").unwrap();
+        // Act / Assert
+        assert_eq!(reg.get("diagram").unwrap().status, ComponentStatus::Inactive);
+    }
 }
