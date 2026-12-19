@@ -1,6 +1,6 @@
 ---
 name: sigmaos-betteroffice-diagrams-maintenance
-description: Maintain SigmaOS-betteroffice-diagrams (system): SigmaOS BetterOffice — Diagramming component
+description: "Maintain SigmaOS-betteroffice-diagrams (system): SigmaOS BetterOffice — Diagramming component"
 ---
 
 # SigmaOS-betteroffice-diagrams Maintenance & Parity Skill
