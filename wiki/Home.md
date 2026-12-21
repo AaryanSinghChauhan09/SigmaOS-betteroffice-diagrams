@@ -4,7 +4,7 @@ SigmaOS BetterOffice — Diagramming component
 
 ## Overview
 
-`SigmaOS-betteroffice-diagrams` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-betteroffice-diagrams` — BetterOffice diagramming and flowchart engine for SigmaOS. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, tested code, and SigmaOS identity only.
 
