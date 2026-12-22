@@ -1,6 +1,6 @@
 # SigmaOS-betteroffice-diagrams
 
-- **Description:** SigmaOS BetterOffice — Diagramming component
+- **Description:** BetterOffice diagramming and flowchart engine for SigmaOS
 - **Language:** Rust · **Maturity:** implemented
 - **Implementation:** Rust crate — 2 source file(s), ~316 non-empty LOC
 - **Tests:** none detected
