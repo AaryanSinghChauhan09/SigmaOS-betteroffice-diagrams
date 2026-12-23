@@ -3,6 +3,7 @@ name = "SigmaOS-betteroffice-diagrams"
 version = "0.1.0"
 category = "productivity"
 description = "BetterOffice diagramming and flowchart engine for SigmaOS"
+language = "rust"
 license = "GPL-3.0-or-later"
 
 [consolidation]
